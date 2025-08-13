@@ -1,0 +1,11 @@
+com\pandemic\cucumber\pagebeam\districtPageFactory.class
+com\pandemic\cucumber\setup\ConfigFileReader.class
+com\pandemic\hooks\Hooks.class
+com\pandemic\cucumber\tests\CucumberRunnerTests.class
+com\pandemic\cucumber\utils\ExcelReader$1.class
+com\pandemic\cucumber\definations\virusTest.class
+com\pandemic\cucumber\utils\ExtentReportManager.class
+com\pandemic\cucumber\setup\DriverSetup.class
+com\pandemic\cucumber\utils\ExcelReader.class
+com\pandemic\cucumber\definations\districtTest.class
+com\pandemic\cucumber\pagebeam\VirusPageFactory.class
